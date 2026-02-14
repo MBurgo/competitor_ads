@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "competitors": [
+    {
+      "id": "motley_fool_us",
+      "name": "Motley Fool US",
+      "category": "Financial Publisher",
+      "meta_page_id": "22938270925",
+      "landing_pages": [
+        "https://www.fool.com/",
+        "https://www.fool.com/investing/stock-advisor/"
+      ],
+      "rss_feeds": [
+        "https://www.fool.com/feeds/index.aspx"
+      ],
+      "email_label": "fool_us",
+      "notes": "Mothership — watch for creative angles that will likely migrate to AU."
+    },
+    {
+      "id": "motley_fool_uk",
+      "name": "Motley Fool UK",
+      "category": "Financial Publisher",
+      "meta_page_id": "",
+      "landing_pages": [
+        "https://www.fool.co.uk/"
+      ],
+      "rss_feeds": [
+        "https://www.fool.co.uk/feed/"
+      ],
+      "email_label": "fool_uk",
+      "notes": "UK arm — similar regulatory environment to AU."
+    },
+    {
+      "id": "investsmart",
+      "name": "InvestSMART",
+      "category": "Financial Publisher",
+      "meta_page_id": "",
+      "landing_pages": [
+        "https://www.investsmart.com.au/"
+      ],
+      "rss_feeds": [],
+      "email_label": "investsmart",
+      "notes": "Direct AU competitor in the subscription advice space."
+    },
+    {
+      "id": "superhero",
+      "name": "Superhero",
+      "category": "Broker / Platform",
+      "meta_page_id": "",
+      "landing_pages": [
+        "https://www.superhero.com.au/"
+      ],
+      "rss_feeds": [],
+      "email_label": "superhero",
+      "notes": "Younger-skewing platform; strong social/paid presence."
+    },
+    {
+      "id": "pearler",
+      "name": "Pearler",
+      "category": "Broker / Platform",
+      "meta_page_id": "",
+      "landing_pages": [
+        "https://www.pearler.com/"
+      ],
+      "rss_feeds": [
+        "https://www.pearler.com/blog/rss.xml"
+      ],
+      "email_label": "pearler",
+      "notes": "Long-term investing platform targeting next-gen investors."
+    },
+    {
+      "id": "etoro_au",
+      "name": "eToro AU",
+      "category": "Broker / Platform",
+      "meta_page_id": "",
+      "landing_pages": [
+        "https://www.etoro.com/en-au/"
+      ],
+      "rss_feeds": [],
+      "email_label": "etoro",
+      "notes": "Heavy paid spend; watch for offer structures and social proof tactics."
+    },
+    {
+      "id": "cmc_markets",
+      "name": "CMC Markets",
+      "category": "Broker / Platform",
+      "meta_page_id": "",
+      "landing_pages": [
+        "https://www.cmcmarkets.com/en-au"
+      ],
+      "rss_feeds": [],
+      "email_label": "cmc",
+      "notes": "Established player with broad product range."
+    },
+    {
+      "id": "stockspot",
+      "name": "Stockspot",
+      "category": "Robo-Advisor",
+      "meta_page_id": "",
+      "landing_pages": [
+        "https://www.stockspot.com.au/"
+      ],
+      "rss_feeds": [
+        "https://blog.stockspot.com.au/feed/"
+      ],
+      "email_label": "stockspot",
+      "notes": "Robo-advisor; different positioning but overlapping audience."
+    }
+  ]
+}
